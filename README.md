@@ -2,7 +2,7 @@
 
 This work has been done as a part of the Wireless Sensor Networks course at my university.
 
-ECG (electrocardiogram) data for four human subjects in the form of CSV files is provided while sitting and walking.
+ECG (electrocardiogram) data (LL-LA or left leg - left arm) for four human subjects in the form of CSV files is provided while sitting and walking.
 
 ## Purpose
 
